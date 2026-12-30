@@ -1,4 +1,8 @@
 # module-search-mysql-like
+
+> **Abandoned.** This module targets the MySQL search adapter of Magento 2.2-2.3,
+> which was removed in Magento 2.4. For MySQL search on Magento 2.4 use
+> [swissup/module-search-mysql-legacy](https://github.com/swissup/search-mysql-legacy/).
  
 Magento 2.2-2.3 module for mysql search with LIKE
 
